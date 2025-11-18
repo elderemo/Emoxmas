@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Emo Xmas Menu</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="min-h-screen bg-gradient-to-b from-neutral-900 to-neutral-800 text-neutral-100 p-6">
+  <div class="max-w-4xl mx-auto bg-black/40 backdrop-blur-md rounded-2xl shadow-2xl p-8">
+    <h1 class="text-4xl font-bold mb-6">Emo Christmas Pop-Up Bar — Drink Menu</h1>
+
+    <h2 class="text-2xl font-bold mt-8 mb-3">☠️ Signature Cocktails</h2>
+    <ul class="space-y-4">
+      <li><strong>All I Want for Xmas Is Doom</strong><br><span class="text-neutral-400">Black vodka · Pomegranate · Activated charcoal · Blackberry foam</span></li>
+      <li><strong>Santa Hates You (Probably)</strong><br><span class="text-neutral-400">Spiced rum · Ginger beer · Lime · Red/black bitters</span></li>
+      <li><strong>Sleigh My Feelings</strong><br><span class="text-neutral-400">Vanilla whiskey · Cold brew · Peppermint cream · Cocoa dust</span></li>
+      <li><strong>Skelly Santa’s Sadboy Margarita</strong><br><span class="text-neutral-400">Tequila · Cranberry · Triple sec · Charcoal salt rim</span></li>
+    </ul>
+
+    <h2 class="text-2xl font-bold mt-8 mb-3">🍺 Beer & Cider</h2>
+    <ul class="space-y-2 text-neutral-300">
+      <li>Emo Forever — Black Lager</li>
+      <li>Crybaby Christmas — Spiced Hard Cider</li>
+      <li>Seasonal taps (rotating)</li>
+    </ul>
+
+    <h2 class="text-2xl font-bold mt-8 mb-3">🧊 Mocktails</h2>
+    <ul class="space-y-2 text-neutral-300 mb-10">
+      <li><strong>Peppermint Panic Attack</strong><br><span class="text-neutral-400">Mint soda · Cream · Crushed candy cane</span></li>
+      <li><strong>Jingle Bell Breakdown</strong><br><span class="text-neutral-400">Cranberry · Lemon · Soda · Black sugar rim</span></li>
+    </ul>
+  </div>
+</body>
+</html>
