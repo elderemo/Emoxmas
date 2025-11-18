@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>When We Were Yule Fest Menu</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Courier New', monospace;
+      background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+      color: #000;
+      padding: 20px;
+      min-height: 100vh;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      background: white;
+      padding: 40px;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.8);
+      border: 3px solid #000;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 2.5em;
+      margin-bottom: 30px;
+      letter-spacing: 2px;
+      font-weight: bold;
+      text-transform: uppercase;
+      animation: pulse 2s ease-in-out infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.02); }
+    }
+
+    .section-header {
+      text-align: center;
+      font-size: 1.8em;
+      margin: 30px 0 15px;
+      font-weight: bold;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .menu-item {
+      padding: 8px 0;
+      font-size: 1.1em;
+      line-height: 1.6;
+      margin-left: 20px;
+      transition: transform 0.2s, color 0.2s;
+      cursor: pointer;
+    }
+
+    .menu-item:hover {
+      transform: translateX(10px);
+      color: #e74c3c;
+    }
+
+    .divider {
+      text-align: center;
+      margin: 30px 0;
+    }
+
+    .skull-container,
+    .santa-container,
+    .lightning-container {
+      text-align: center;
+      margin: 20px 0;
+    }
+
+    .skull {
+      width: 80px;
+      height: 80px;
+      display: inline-block;
+      animation: float 3s ease-in-out infinite;
+    }
+
+    .santa {
+      width: 150px;
+      height: 150px;
+      display: inline-block;
+      animation: wobble 4s ease-in-out infinite;
+    }
+
+    .lightning {
+      width: 60px;
+      height: 60px;
+      display: inline-block;
+      animation: flash 1.5s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-10px); }
+    }
+
+    @keyframes wobble {
+      0%, 100% { transform: rotate(0deg); }
+      25% { transform: rotate(-5deg); }
+      75% { transform: rotate(5deg); }
+    }
+
+    @keyframes flash {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.5; }
+    }
+
+    .checkerboard {
+      width: 100%;
+      height: 40px;
+      display: flex;
+      margin: 20px 0;
+      animation: slide 2s linear infinite;
+    }
+
+    @keyframes slide {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50px); }
+    }
+
+    .checker {
+      flex: 1;
+      min-width: 50px;
+    }
+
+    .checker:nth-child(odd) {
+      background: #2ecc71;
+    }
+
+    .checker:nth-child(even) {
+      background: #000;
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        padding: 20px;
+      }
+      
+      h1 {
+        font-size: 1.8em;
+      }
+      
+      .section-header {
+        font-size: 1.4em;
+      }
+      
+      .menu-item {
+        font-size: 1em;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>WHEN WE WERE YULE FEST MENU</h1>
+    
+    <div class="santa-container">
+      <svg class="santa" viewBox="0 0 120 120">
+        <circle cx="60" cy="66" r="33.6" stroke="black" stroke-width="2" fill="white"/>
+        <circle cx="50.4" cy="74.4" r="8.4" stroke="black" stroke-width="2" fill="black"/>
+        <circle cx="69.6" cy="74.4" r="8.4" stroke="black" stroke-width="2" fill="black"/>
+        <polygon points="30,90 60,114 90,90" fill="red" stroke="black" stroke-width="2"/>
+        <rect x="30" y="90" width="60" height="12" fill="red" stroke="black" stroke-width="2"/>
+        <circle cx="60" cy="114" r="7.2" fill="white" stroke="black" stroke-width="2"/>
+      </svg>
+    </div>
+
+    <div class="divider">
+      <div class="checkerboard">
+        <div class="checker"></div>
+        <div class="checker"></div>
+        <div class="checker"></div>
+        <div class="checker"></div>
+        <div class="checker"></div>
+        <div class="checker"></div>
+        <div class="checker"></div>
+        <div class="checker"></div>
+        <div class="checker"></div>
+        <div class="checker"></div>
+        <div class="checker"></div>
+        <div class="checker"></div>
+        <div class="checker"></div>
+        <div class="checker"></div>
+        <div class="checker"></div>
+        <div class="checker"></div>
+        <div class="checker"></div>
+        <div class="checker"></div>
+      </div>
+    </div>
+
+    <div class="skull-container">
+      <svg class="skull" viewBox="0 0 60 60">
+        <circle cx="30" cy="30" r="25" fill="white" stroke="black" stroke-width="2"/>
+        <circle cx="21" cy="39" r="6" fill="black"/>
+        <circle cx="39" cy="39" r="6" fill="black"/>
+        <rect x="18" y="12" width="24" height="10" fill="white" stroke="black" stroke-width="2"/>
+      </svg>
+    </div>
+
+    <h2 class="section-header">SIGNATURE COCKTAILS</h2>
+    
+    <div class="lightning-container">
+      <svg class="lightning" viewBox="0 0 80 80">
+        <polygon points="32,76 48,48 36,48 52,4 24,36 36,36" fill="#ffeb3b" stroke="#ffeb3b" stroke-width="2"/>
+      </svg>
+    </div>
+    
+    <div class="menu-item">🎄 Misery Business Mule — Ginger beer, vodka, black cherry syrup</div>
+    <div class="menu-item">💀 Sugar, We're Goin' Down Sangria — Red wine, apple spice, cinnamon</div>
+    <div class="menu-item">⚡ Helena Hot Toddy — Whiskey, honey, clove, emo tears</div>
+    <div class="menu-item">🖤 Last Christmas Punch — Rum, cranberry, lime, heartbreak</div>
+    <div class="menu-item">🥀 The Black Parade Punch — Gin, blackberry, soda, tears</div>
+
+    <div class="divider">
+      <div class="checkerboard">
+        <div class="checker"></div>
+        <div class="checker"></div>
+        <div class="checker"></div>
+        <div class="checker"></div>
+        <div class="checker"></div>
+        <div class="checker"></div>
+        <div class="checker"></div>
+        <div class="checker"></div>
+        <div class="checker"></div>
+        <div class="checker"></div>
+        <div class="checker"></div>
+        <div class="checker"></div>
+        <div class="checker"></div>
+        <div class="checker"></div>
+        <div class="checker"></div>
+        <div class="checker"></div>
+        <div class="checker"></div>
+        <div class="checker"></div>
+      </div>
+    </div>
+
+    <div class="skull-container">
+      <svg class="skull" viewBox="0 0 60 60">
+        <circle cx="30" cy="30" r="25" fill="white" stroke="black" stroke-width="2"/>
+        <circle cx="21" cy="39" r="6" fill="black"/>
+        <circle cx="39" cy="39" r="6" fill="black"/>
+        <rect x="18" y="12" width="24" height="10" fill="white" stroke="black" stroke-width="2"/>
+      </svg>
+    </div>
+
+    <h2 class="section-header">MOCKTAILS & COLD DRINKS</h2>
+    
+    <div class="lightning-container">
+      <svg class="lightning" viewBox="0 0 80 80">
+        <polygon points="32,76 48,48 36,48 52,4 24,36 36,36" fill="#ffeb3b" stroke="#ffeb3b" stroke-width="2"/>
+      </svg>
+    </div>
+    
+    <div class="menu-item">🌨 Snow Angels Fizz — Sparkling water, blueberry, lime</div>
+    <div class="menu-item">🖤 Soft Scene Kid Soda — Cola, activated charcoal, mint</div>
+    <div class="menu-item">🥀 Holly Jolly Breakdown — Ginger beer, cranberry, lime</div>
+
+    <div class="divider">
+      <div class="checkerboard">
+        <div class="checker"></div>
+        <div class="checker"></div>
+        <div class="checker"></div>
+        <div class="checker"></div>
+        <div class="checker"></div>
+        <div class="checker"></div>
+        <div class="checker"></div>
+        <div class="checker"></div>
+        <div class="checker"></div>
+        <div class="checker"></div>
+        <div class="checker"></div>
+        <div class="checker"></div>
+        <div class="checker"></div>
+        <div class="checker"></div>
+        <div class="checker"></div>
+        <div class="checker"></div>
+        <div class="checker"></div>
+        <div class="checker"></div>
+      </div>
+    </div>
+
+    <div class="skull-container">
+      <svg class="skull" viewBox="0 0 60 60">
+        <circle cx="30" cy="30" r="25" fill="white" stroke="black" stroke-width="2"/>
+        <circle cx="21" cy="39" r="6" fill="black"/>
+        <circle cx="39" cy="39" r="6" fill="black"/>
+        <rect x="18" y="12" width="24" height="10" fill="white" stroke="black" stroke-width="2"/>
+      </svg>
+    </div>
+
+    <h2 class="section-header">SHOTS FOR THE BROKEN</h2>
+    
+    <div class="lightning-container">
+      <svg class="lightning" viewBox="0 0 80 80">
+        <polygon points="32,76 48,48 36,48 52,4 24,36 36,36" fill="#ffeb3b" stroke="#ffeb3b" stroke-width="2"/>
+      </svg>
+    </div>
+    
+    <div class="menu-item">💀 Tears in the Snow — Coconut rum, blue curaçao</div>
+    <div class="menu-item">⚡ Deck the Halls, Not My Ex — Peppermint schnapps, chocolate</div>
+    <div class="menu-item">🎄 Sleigh My Feelings — Cinnamon whiskey, Rumchata</div>
+
+    <div class="divider">
+      <div class="checkerboard">
+        <div class="checker"></div>
+        <div class="checker"></div>
+        <div class="checker"></div>
+        <div class="checker"></div>
+        <div class="checker"></div>
+        <div class="checker"></div>
+        <div class="checker"></div>
+        <div class="checker"></div>
+        <div class="checker"></div>
+        <div class="checker"></div>
+        <div class="checker"></div>
+        <div class="checker"></div>
+        <div class="checker"></div>
+        <div class="checker"></div>
+        <div class="checker"></div>
+        <div class="checker"></div>
+        <div class="checker"></div>
+        <div class="checker"></div>
+      </div>
+    </div>
+
+    <div class="skull-container">
+      <svg class="skull" viewBox="0 0 60 60">
+        <circle cx="30" cy="30" r="25" fill="white" stroke="black" stroke-width="2"/>
+        <circle cx="21" cy="39" r="6" fill="black"/>
+        <circle cx="39" cy="39" r="6" fill="black"/>
+        <rect x="18" y="12" width="24" height="10" fill="white" stroke="black" stroke-width="2"/>
+      </svg>
+    </div>
+
+    <h2 class="section-header">SMALL BITES</h2>
+    
+    <div class="lightning-container">
+      <svg class="lightning" viewBox="0 0 80 80">
+        <polygon points="32,76 48,48 36,48 52,4 24,36 36,36" fill="#ffeb3b" stroke="#ffeb3b" stroke-width="2"/>
+      </svg>
+    </div>
+    
+    <div class="menu-item">🍪 Broken Heart Cookies — Black & red icing</div>
+    <div class="menu-item">🥖 Emo Charcuterie — Cured meats, blackberries, dark cheeses</div>
+    <div class="menu-item">🖤 Garlic Knots of Quiet Desperation — Extra butter, obviously</div>
+    <div class="menu-item">🥀 Pierce My Breadstick — Spicy marinara dip</div>
+
+    <div class="divider">
+      <div class="checkerboard">
+        <div class="checker"></div>
+        <div class="checker"></div>
+        <div class="checker"></div>
+        <div class="checker"></div>
+        <div class="checker"></div>
+        <div class="checker"></div>
+        <div class="checker"></div>
+        <div class="checker"></div>
+        <div class="checker"></div>
+        <div class="checker"></div>
+        <div class="checker"></div>
+        <div class="checker"></div>
+        <div class="checker"></div>
+        <div class="checker"></div>
+        <div class="checker"></div>
+        <div class="checker"></div>
+        <div class="checker"></div>
+        <div class="checker"></div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
